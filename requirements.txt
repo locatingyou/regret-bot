@@ -1,0 +1,11 @@
+discord.py
+git+https://github.com/notiku/discord_ios/
+aiosqlite
+psutil
+pytz
+flask
+flask-cors
+wavelink
+httpx
+python-dotenv
+sqlite3
